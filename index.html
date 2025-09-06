@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="assets/css/styles.css">
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+        <title id="site-title">Carregando...</title>
+        <link rel="icon" href="assets/img/logo.png">
+    </head>
+    <body>
+        <header class="l-header">
+            <nav class="nav bd-grid">
+                <div>
+                    <a href="#" class="nav__logo"></a>
+                </div>
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link active">Início</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">Sobre</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <main class="l-main">
+            <section class="home" id="home">
+                <div class="home__container bd-grid">
+                    <h1 class="home__title"><span id="home-title"></span></h1>
+                    <div class="portfolio__container bd-grid" style="display: flex; padding-top: 2rem; justify-content: center; align-items: center; text-align: center;">
+                        <div>
+                            <div> 
+                                <a id="whatsapp-link" href="#" target="_blank" class="portfolio__button">
+                                    Faça seu pedido agora no WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="home__scroll">
+                        <a href="#about" class="home__scroll-link"><i class='bx bx-up-arrow-alt' ></i>Conteúdo</a>
+                    </div>
+
+                </div>
+            </section>
+            
+            <section class="about section" id="about">
+                <h2 class="section-title">Quem Somos</h2>
+
+                <div class="about__container bd-grid">
+                    <div>
+                        <img src="assets/img/logo.png" style="width: 200rem;" alt="">
+                    </div>
+
+                   <div>
+                        <h2 class="about__subtitle">Nossa História</h2>
+                        <div id="about-text" class="about__text"></div>
+                    </div>
+                                        
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer section">
+            <div class="footer__container">
+                <div class="footer__data" style="margin: 5em;">
+                    <h2 id="footer-title-fantasia" class="footer__title"></h2>
+                    <h2 id="footer-title-razao" class="footer__title"></h2>
+                    <div class="footer__title">
+                        <p id="footer-slogan"></p>
+                        <br>
+                        <p><strong>CNPJ: </strong><span id="footer-cnpj"></span></p>
+                        <p><strong>Endereço: </strong><span id="footer-endereco"></span></p>
+                        <p><strong>CEP: </strong><span id="footer-cep"></span></p>
+                        <p><strong>Horário de funcionamento:</strong></p>
+                        <p id="footer-horario" style="margin-left: 2rem;"></p>
+                        <p><strong>AFE e AE: </strong><span id="footer-afe"></span></p>
+                        <p><strong>Licença ou Alvará Sanitário: </strong><span id="footer-alvara"></span></p>
+                        <p><strong>Responsável Técnico: </strong><span id="footer-resp-tecnico"></span></p>
+                        <p><strong>Telefone: </strong><span id="footer-telefone"></span></p>
+                        <p><strong>Celular: </strong><span id="footer-celular"></span></p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+        <script src="https://unpkg.com/scrollreveal"></script>
+        
+        <script src="assets/js/config.js"></script>
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
